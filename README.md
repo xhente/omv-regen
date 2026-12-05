@@ -265,9 +265,7 @@ Comandos principales:
    * No obstante, úsalo bajo tu responsabilidad y revisa siempre los mensajes antes de confirmar cada paso.
 
 
-Espero que omv-regen te haya resultado útil, si quieres puedes invitarme a un café. ¡Muchas gracias!
-
-[<img alt="buy me  a coffee" width="200px" src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" />](https://www.buymeacoffee.com/xhente)
+Espero que omv-regen te haya resultado útil.
 
 _____________________________________________________________________________________________________________________
 
@@ -537,6 +535,4 @@ Main commands:
    * However, use it responsibly and always review the messages before confirming each step.
 
 
-I hope that omv-regen has been useful to you, if you want you can buy me a coffee. Thank you so much!
-
-[<img alt="buy me  a coffee" width="200px" src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" />](https://www.buymeacoffee.com/xhente)
+I hope that omv-regen has been useful to you.
